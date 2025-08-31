@@ -95,12 +95,8 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground dark;
+    @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
-  }
-  
-  html {
-    @apply dark;
   }
 }
 
